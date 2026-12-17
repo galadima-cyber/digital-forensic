@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<AutopsyCase>
+  <SchemaVersion>6.0</SchemaVersion>
+  <CreatedDate>2026/12/17 13:49:07 (WAT)</CreatedDate>
+  <ModifiedDate>2026/12/17 13:49:21 (WAT)</ModifiedDate>
+  <CreatedByAutopsyVersion>4.23.1</CreatedByAutopsyVersion>
+  <SavedByAutopsyVersion>4.23.1</SavedByAutopsyVersion>
+  <Case>
+    <Name>cip-b102-lab1-muhammad-mukhtar-bello_20261217_134907</Name>
+    <DisplayName>CIP-B102-Lab1-Muhammad-Mukhtar-Bello</DisplayName>
+    <Number>001</Number>
+    <Examiner>Muhammad Mukhtar Bello</Examiner>
+    <ExaminerPhone>09011027495</ExaminerPhone>
+    <ExaminerEmail>mukhtargaladeema@gmail.com</ExaminerEmail>
+    <CaseNotes/>
+    <CaseType>Single-user case</CaseType>
+    <Database/>
+    <CaseDatabase>autopsy.db</CaseDatabase>
+    <TextIndex/>
+  </Case>
+  <ContentProvider>
+    <Name/>
+  </ContentProvider>
+  <OriginalCase/>
+</AutopsyCase>
