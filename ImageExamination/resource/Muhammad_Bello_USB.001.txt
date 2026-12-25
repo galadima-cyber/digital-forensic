@@ -1,0 +1,55 @@
+﻿NOTICE: Imaging failed with the following error:
+The specified network resource or device is no longer available. (55)
+This image is incomplete!
+
+Created By Exterro® FTK® Imager 8.3.1.6 
+
+Case Information: 
+Case Number: CASE02
+Evidence Number: 001
+Unique Description: 
+Examiner: Muhammad Mukhtar bello
+Notes:  
+Encrypted Password : N/A
+
+Computer Name: DESKTOP-OQEVTJ0
+Windows Edition: Windows 11 Pro
+Windows Version: Microsoft Windows 6.3.26300.10251
+OS build: 6.3.26300
+Processor: AMD Ryzen 5 PRO 5650U with Radeon Graphics     
+Installed RAM: 8 GB
+
+--------------------------------------------------------------
+
+Information for C:\Users\GALADIMA\Documents\Muhammad_Bello_USB:
+
+Physical Evidentiary Item (Source) Information:
+  [Device Info]
+    Source Type: Physical
+  [Drive Geometry]
+    Cylinders: 7,648
+    Tracks per Cylinder: 255
+    Sectors per Track: 63
+    Bytes per Sector: 512
+    Sector Count: 122,880,000
+  [Physical Drive Information]
+    Drive Model: VendorCo ProductCode USB Device
+    Drive Serial Number: 3742891042249447322
+    Drive Interface Type: USB
+    Removable drive: True
+    Source data size: 60000 MB
+    Sector count:    122880000
+  [Computed Hashes]
+    MD5 Hash:    3657b4394c6d718bc3e2f2d5499433e5
+    SHA1 Hash:   25875cb1b222dab40f8d68479cec447a4acf6c2b
+
+Verification Definitions:
+  Computed hash: The hash calculated of the source media during the creation or verify process
+  Stored verification hash: The hash calculated during image acquisition and stored inside the image
+  Report hash: The hash calculated during image acquisition and stored in the image summary report
+
+Image Information:
+  Acquisition started:   Fri Dec 25 17:08:48 2026 (2026-12-25T16:08:48Z)
+  Acquisition finished:  Fri Dec 25 20:51:18 2026 (2026-12-25T19:51:18Z)
+  Segment list:
+    C:\Users\GALADIMA\Documents\Muhammad_Bello_USB.001
